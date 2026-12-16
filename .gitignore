@@ -1,0 +1,10 @@
+config.php
+sales-config.php
+.env
+.env.*
+brunna-private/
+sales/
+orders/
+*.sqlite*
+*.db
+*.log
