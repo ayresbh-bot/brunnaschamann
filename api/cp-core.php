@@ -40,7 +40,7 @@ function cp_catalog(): array { return [
  'dance-online-2027-launch'=>['title'=>'Dança Feminina Online — ano de 2027','cents'=>11100,'installments'=>3,'dance'=>true,'active'=>false],
  'dance-online-month'=>['title'=>'Dança Feminina Online — mensalidade','cents'=>11100,'installments'=>1,'dance'=>true],
  'dance-online-single'=>['title'=>'Dança Feminina Online — aula avulsa','cents'=>7000,'installments'=>1,'dance'=>true],
- 'jornada-movimente-2027'=>['title'=>'Jornada Movimente-se 2027 — 4 a 31 de janeiro','cents'=>19700,'installments'=>6,'dance'=>false],
+ 'jornada-movimente-2027'=>['title'=>'Jornada Movimente-se 2027 — início em 13 de janeiro','cents'=>19700,'installments'=>6,'dance'=>false],
  'mentoria'=>['title'=>'Mentoria Movimente-SE — 10 semanas','cents'=>180000,'installments'=>6,'dance'=>false],
  'jornada'=>['title'=>'Jornada Detox Espiritual — 01/01/2027','cents'=>29700,'installments'=>5,'dance'=>false],
  ]; }
